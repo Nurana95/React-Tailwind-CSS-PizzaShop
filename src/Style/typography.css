@@ -1,0 +1,179 @@
+.h5 {
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 100%;
+}
+
+.p-Primary {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 100%;
+}
+
+.h3 {
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 200%;
+}
+
+.titlePrimary {
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 200%;
+    color: var(--color-primary)
+}
+
+.h4 {
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 110%;
+    letter-spacing: 0;
+    color: black
+}
+
+.h4Secondary {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 200%;
+    letter-spacing: 0;
+    color: var(--color-dark)
+}
+
+.p {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 200%;
+    letter-spacing: 0;
+}
+
+.btnSecondary {
+    height: 74px;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 200%;
+    color: white;
+    width: 235px;
+    border-radius: 162.94px;
+    background-color: var(--color-primary);
+}
+
+.input {
+
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 110%;
+    letter-spacing: 0;
+}
+
+.input::placeholder {
+    color: var(--color-placheldor);
+}
+
+.inputPrimary {
+    padding: 0 78px 0 78px;
+    border-radius: 25px;
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 153%;
+    letter-spacing: 0;
+
+}
+
+.inputPrimary:focus {
+    border: none;
+}
+
+.inputPrimary::placeholder {
+    color: var(--color-dark);
+}
+
+.spanPrimary {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 200%;
+    letter-spacing: 0;
+}
+
+.label {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 100%;
+    color: var(--color-dark)
+}
+
+
+
+.Radius {
+    border-radius: 20px;
+}
+
+@media (max-width: 800px) {
+    .h5 {
+        font-size: 14px;
+    }
+
+    .h4Secondary {
+        font-size: 16px;
+    }
+
+    .h3 {
+        font-size: 14px;
+        line-height: 100%;
+    }
+
+    .Radius {
+        border-radius: 10px;
+    }
+
+    .label {
+        font-size: 12px;
+    }
+
+    .inputPrimary {
+        font-size: 12px;
+        line-height: 200%;
+        border-radius: 10px;
+        padding: 0 25px 0 25px;
+
+    }
+
+    .inputPrimary ::placeholder {
+        font-size: 12px;
+    }
+
+    .p-Primary {
+        font-size: 12px;
+    }
+
+    .input {
+        font-size: 11.93px;
+        line-height: 110%;
+
+    }
+
+    .h4 {
+        font-size: 14px;
+        line-height: 100%;
+    }
+
+    .spanPrimary {
+        font-size: 12px;
+        line-height: 120%;
+
+    }
+
+    .titlePrimary {
+        font-size: 16px;
+        line-height: 100%;
+    }
+
+    .p {
+        font-size: 14px;
+        line-height: 100%;
+    }
+
+    .p {
+        font-size: 12px;
+        line-height: 200%;
+    }
+}

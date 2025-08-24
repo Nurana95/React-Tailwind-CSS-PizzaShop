@@ -1,0 +1,36 @@
+@theme {
+  --color-primary: #FF8A00;
+  --color-primaryLight: #FFF4E7;
+  --color-secondary: #3FA72F;
+  --color-secondaryLight: #3FC66E;
+  --color-dark: #311F09;
+  --color-light: #fbfafa;
+  --color-lightDark: #D0CCC7;
+  --color-darkLight: #5C4529;
+  --color-darkSand: rgb(214, 207, 198);
+  --color-error: #FF3838;
+  --color-placheldor: #A0978C;
+  --color-orangeLight: #fdc687;
+  --color-warmGray: #E3E2E0;
+  --color-coffee: #ebe0d9;
+  --color-coffeeLight: #ffe8cc;
+  --color-StoneGray: #DCD4CB;
+  --color-brownLight: #59442B;
+  --color-mintCream: rgb(236, 250, 241);
+  --color-brand: #512982;
+  --color-lightGray: rgb(243, 241, 240);
+  --color-gray: #C4C4C4;
+  --color-brown: #A08D76;
+  --color-ballGreen: #CEEFC8;
+  --color-ballBlue: #e8f4fa;
+  --color-ballBlush: #fcd8af;
+  --color-ballPeaChpuff: #fce4c8;
+  --color-ballPurple: #f7cefd;
+  --color-ballLightBlush: #fbebeb;
+  --color-sand: rgb(249, 240, 228);
+  --color-lightSand: rgb(255, 251, 245);
+  --color-brandlight: #53A5E0;
+  --font-Poppins: 'Poppins', sans-serif;
+  --font-Raleway: 'Raleway', sans-serif;
+  --font-Tinos: 'Tinos', sans-serif;
+}

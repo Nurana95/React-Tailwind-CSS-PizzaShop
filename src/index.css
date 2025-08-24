@@ -1,0 +1,160 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Raleway:wght@400;700&family=Tinos:wght@400;700&display=swap');
+@import 'Style/app.css';
+@import 'Style/typography.css';
+@import 'Style/color.css';
+
+
+
+* {
+  box-sizing: border-box;
+  outline: none;
+
+}
+
+
+
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+body {
+  background-color: white;
+}
+
+@layer utilities {
+  .container {
+    width: 100%;
+    padding: 0 164px;
+    max-width: 100%;
+
+  }
+
+  @media (max-width: 1300px) {
+    .container {
+      padding: 0 25px;
+
+    }
+  }
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+.btn,
+h2,
+h3,
+h4,
+h5,
+a,
+label,
+button,
+::placeholder,
+h6,
+input,
+select,
+option,
+p {
+  font-family: var(--font-Poppins);
+  transition: all 0.3s ease-in-out;
+
+}
+
+
+
+h6 {
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -1px;
+
+}
+
+@media (max-width: 1300px) {
+  h6 {
+    font-size: 14px;
+    letter-spacing: 0px;
+  }
+
+
+}
+
+@media (max-width: 1400px) {
+
+  .max850px {
+    width: 850px;
+  }
+}
+
+
+
+input {
+  background: var(--color-light)
+}
+
+.w-51 {
+  width: 51px;
+  height: 51px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+}
+
+.a {
+  font-weight: 400;
+  font-size: 14px;
+}
+
+
+
+
+
+.btn,
+.btnMain {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 200%;
+  border-radius: 162.94px;
+  color: white;
+  max-width: 232.42px;
+  width: 100%;
+  height: 74.44px;
+}
+
+@media (max-width: 800px) {
+  .btn {
+    height: 55px;
+    font-size: 14px;
+    width: 168px;
+  }
+
+  .h5 {
+    font-size: 14px;
+
+  }
+
+
+  .btnMain {
+    height: 44.55px;
+    font-size: 14px;
+    width: 139.1px;
+  }
+
+
+}
+
+button,
+input,
+a {
+  cursor: pointer;
+}
